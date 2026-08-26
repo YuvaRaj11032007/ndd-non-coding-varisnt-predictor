@@ -1,3 +1,18 @@
+#Data and large genomic files
+data/
+*.vcf
+*.vcf.gz
+*.fasta
+*.fa
+*.bed
+#model check points and cache
+*.pt
+*.pth
+checkpoints/
+#virtual environments
+.env
+env/
+venv/mk
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
