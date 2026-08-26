@@ -1,1 +1,1 @@
-# ndd-non-coding-varisnt-predictor
+# ndd-non-coding-variant-predictor
